@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos Ecodivers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsivestyle.css">
+</head>
+<body class="cursos-page">
+    <header>
+        <!-- Logo da Ecodivers -->
+<div class="header-logo">
+  <a href="https://ecodivers.com.br/inicio">
+    <img src="imagens/logo-ecodivers.png" alt="Logo Ecodivers" />
+  </a>
+</div>
+        <nav>
+            <ul>
+                <li><a href="Index.html#video">Início</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="Index.html#especialidades">Especialidades</a></li>
+                <li><a href="Index.html#faq">FAQ</a></li>
+                <li><a href="https://wa.me/556184842622?text=Ol%C3%A1,%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20cursos%20de%20mergulho,%20clique%20aqui%20e%20fale%20conosco.">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Nossos Cursos</h1>
+        <div class="cursos-container">
+            <div class="curso-card">
+                <img src="imagens/openwater.jpg" alt="Open Water Diver" class="curso-img">
+                <div class="curso-nome">Open Water Diver</div>
+                <div class="curso-desc">O curso básico para quem quer iniciar no mergulho autônomo e conquistar certificação internacional.</div>
+                <button class="btn-saiba-mais">Saiba mais</button>
+            </div>
+            <div class="curso-card">
+                <img src="imagens/advopen.jpg" alt="Advanced Diver" class="curso-img">
+                <div class="curso-nome">Advanced Open Water Diver</div>
+                <div class="curso-desc">Aprofunde seus conhecimentos e habilidades, explorando novos tipos de mergulho e ambientes.</div>
+                <button class="btn-saiba-mais">Saiba mais</button>
+            </div>
+            <div class="curso-card">
+                <img src="imagens/rescdiv.jpg" alt="Rescue Diver" class="curso-img">
+                <div class="curso-nome">Rescue Diver</div>
+                <div class="curso-desc">Aprenda a prevenir e gerenciar emergências no mergulho, tornando-se um mergulhador mais seguro.</div>
+                <button class="btn-saiba-mais">Saiba mais</button>
+            </div>
+            <div class="curso-card">
+                <img src="imagens/master.jpg" alt="Batismo" class="curso-img">
+                <div class="curso-nome">Divemaster</div>
+                <div class="curso-desc">O curso de Divemaster é o primeiro curso profissionalizante da PADI. É um importante passo na expansão das habilidades de resolução de problemas.</div>
+                <button class="btn-saiba-mais">Saiba mais</button>
+            </div>
+            <div class="curso-card">
+                <img src="imagens/discover.jpg" alt="Mergulho Noturno" class="curso-img">
+                <div class="curso-nome">Discover Scuba Diving</div>
+                <div class="curso-desc">Primeira experiência do aluno mergulhador com o ambiente subaquático e com a unidade scuba.</div>
+                <button class="btn-saiba-mais">Saiba mais</button>
+            </div>
+            <div class="curso-card">
+                <img src="imagens/masted.jpg" alt="Mergulho em Naufrágio" class="curso-img">
+                <div class="curso-nome"> Master Scuba Diver</div>
+                <div class="curso-desc"> A classificação Master Scuba Diver é a classificação mais alta do mergulho recreacional dentro do sistema PADI.</div>
+                <button class="btn-saiba-mais">Saiba mais</button>
+            </div>
+            <!-- Adicione mais cursos conforme necessário -->
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Ecodivers. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Modal de detalhes do curso -->
+    <div id="modal-curso" class="modal-curso">
+        <div class="modal-curso-content">
+            <span class="modal-curso-close">&times;</span>
+            <div id="modal-curso-body">
+                <!-- Conteúdo do curso será inserido aqui via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+const cursosDetalhes = [
+    {
+        nome: "Open Water Diver",
+        conteudo: `<h2>Open Water Diver</h2>
+        <p>O curso básico para quem quer iniciar no mergulho autônomo e conquistar certificação internacional.</p>
+        <ul>
+            <p>O curso Padi “OPEN WATER DIVER” é progressivo e consta de várias etapas. Nas primeiras aulas, o aluno se familiariza com a teoria do mergulho: tipos e técnicas de mergulho, identificação dos equipamentos, meio ambiente, uso das tabelas de mergulho, efeitos da pressão no nosso organismo, entre outras.</p>
+            <p>A finalização do curso – “check-out”- é realizada em um ambiente de águas abertas. Esta poderá ser realizada em águas salgadas ou doces dependendo da disponibilidade e tempo dos futuros mergulhadores. Poderá ser em algum lago que tenha certa ou muita profundidade ou no litoral à escolha da turma de mergulho.</p>
+            <p>Após os treinamentos você será capaz de:</p>
+            <li>Inflar e desinflar um colete equilibrador,</li>
+            <li>Realizar descidas e subidas controladas</li>
+            <li>Diversos tipos de entradas e saídas</li>
+            <li>Controlar os efeitos da pressão</li>
+            <li>Controlar sua flutuabilidade</li>
+            <li>Colocar e retirar o equipamento tanto na superfície quanto no fundo</li>
+            <li>Desalagar e desembaçar a máscara debaixo d’água</li>
+            <li>Utilizar procedimentos de emergência no caso de falta de ar ou mau-funcionamento do regulador (apesar do equipamento ser considerado “à prova de falhas!”)</li>
+            <p>Concluídas todas as etapas, você recebe a carteira permanente de mergulhador emitida pela PADI – certificadora internacionalmente reconhecida com sede nos Estados Unidos – e estará credenciado a mergulhar em qualquer parte do mundo.</p>
+        </ul>`
+    },
+    {
+        nome: "Advanced Open Water Diver",
+        conteudo: `<h2>Advanced Open Water Diver</h2>
+        <p>Aprofunde seus conhecimentos e habilidades, explorando novos tipos de mergulho e ambientes.</p>
+        <ul>
+            <p>O curso avançado capacita o mergulhador nas atividades de: mergulho de profundidade até 40 metros, mergulho de navegação através do uso de bússolas e outras referências, mergulho noturno com uso de lanternas sub-aquáticas e outros equipamentos especiais e mergulho de salvatagem para resgate de objetos submersos.</p>
+            <p>Mergulho Noturno – esta modalidade permite a visualização de animais e plantas subaquáticas na sua coloração real (cores vivas) através do uso de lanternas apropriadas para o mergulho, visto que sem a iluminação artificial o mundo subaquático apresenta-se com uma coloração mais homogênea, voltada para o azul. É considerado pela maioria dos mergulhadores, como a mais empolgante e excitante modalidade de mergulho.</p>
+            <p>Mergulho Profundo – esta modalidade permite ao mergulhador explorar áreas subaquáticas mais profundas onde somente algumas espécies de animais e plantas podem ser vistos. O mergulhador será apto a realizar diversas manobras necessárias para o mergulho profundo, como por exemplo, a parada obrigatória e de segurança, necessária antes do mergulhador emergir na superfície.</p>
+            <p>Mergulho de Navegação – esta modalidade permite ao mergulhador desenvolver a capacidade de se localizar e navegar embaixo d’água através do uso de bússolas e outros recursos naturais, como por exemplo, a posição do sol, correntes, relevo do fundo, entre outros.</p>
+            <p>Mergulho de Salvatagem – esta modalidade permite ao mergulhador desenvolver a capacidade de resgatar objetos submersos, como por exemplo, uma máscara perdida, um regulador, um colete equilibrador, entre outros. O mergulhador também será capacitado a resgatar um companheiro que esteja em dificuldades.</p>
+        </ul>`
+    },
+    {
+        nome: "Rescue Diver",
+        conteudo: `<h2>Rescue Diver</h2>
+        <p>Aprenda a prevenir e gerenciar emergências no mergulho, tornando-se um mergulhador mais seguro.</p>
+        <ul>
+            <p>O Curso Rescue Diver PADI é um passo importante na expansão do conhecimento e experiência do mergulhador, além do nível estritamente recreacional.</p>
+            <p>Mergulhadores de resgate aprendem a olhar além deles mesmos, para pontos de segurança e bem-estar de outros mergulhadores.</p>
+            <p>Não existe uma forma única de se fazer um resgate e sim muitas opções entre as quais o mergulhador pode escolher, dependendo da situação. O curso faz uma abordagem flexível e conceitual para executar resgates. </p>
+            <p>Os mergulhadores aprenderão primeiro a pensar nas opções disponíveis para lidar com a emergência e agir com a melhor delas para a situação.</p>
+        </ul>`
+    },
+    {
+        nome: "Divemaster",
+        conteudo: `<h2>Divemaster</h2>
+        <p>O curso de Divemaster é o primeiro curso profissionalizante da PADI. É um importante passo na expansão das habilidades de resolução de problemas.</p>
+        <ul>
+            <p>O curso de Divemaster é o primeiro curso profissionalizante da PADI. É um importante passo na expansão das habilidades de resolução de problemas desenvolvidas no programa PADI Rescue Diver e estende a aplicação delas do gerenciamento e prevenção de acidentes para situações de supervisão com alunos mergulhadores e mergulhadores certificados. </p>
+            <p>O curso também ajuda os mergulhadores a formarem a atitude de liderança adequada e os prepara para usar o bom julgamento na tomada de decisões. </p>
+            <p>Os candidatos a Divemaster aprendem sobre a resolução de problemas relacionados à segurança, bem como a terem uma atitude positiva voltada à busca de soluções para problemas relativos ao atendimento aos clientes, aos negócios e aos desafios operacionais.</p>
+            <p>Os PADI Divemaster certificados são modelos exemplares de comportamento que seguem as práticas de mergulho responsável e demonstram cuidado com o ambiente aquático. Seus conhecimentos, habilidades e entusiasmo pelo mergulho ajudam as pessoas se divertirem naquilo que têm interesse e de acordo com seus níveis de habilidade.</p>
+        </ul>`
+    },
+    {
+        nome: "Discover Scuba Diving",
+        conteudo: `<h2>Discover Scuba Diving</h2>
+        <p>Primeira experiência do aluno mergulhador com o ambiente subaquático e com a unidade scuba.</p>
+        <ul>
+            <p>O programa Discover Scuba Diving é a primeira experiência do aluno mergulhador com o ambiente subaquático e com a unidade scuba. O objetivo é oferecer aos não mergulhadores uma experiência interessante, agradável e supervisionada que lhes introduza às emoções do mergulho e ao mundo subaquático, ao mesmo tempo em que os incentiva a continuarem a participar da atividade do mergulho.</p>
+            <p>Nesta aventura, o futuro mergulhador aprende um pouco da teoria básica do mergulho, aprende técnicas básicas de montagem, desmontagem e uso do equipamento, além de praticar alguns exercícios sob a água.</p>
+            <p>Ao final do programa Discover Scuba Diving, os participantes recebem um comprovante da experiência PADI, além de ser uma gostosa e divertida experiência.</p>
+            <li>Idade mínima: 10 anos</li>
+        </ul>`
+    },
+    {
+        nome: "Master Scuba Diver",
+        conteudo: `<h2>Master Scuba Diver</h2>
+        <p>A classificação Master Scuba Diver é a classificação mais alta do mergulho recreacional dentro do sistema PADI.</p>
+        <ul>
+            <li>Requisitos para certificação: 12 anos de idade</li>
+            <p>Nota: os mergulhadores com idades entre 12 e 14 anos recebem certificações   Júnior Master Scuba Diver.</p>
+            <li>Certificado como Advanced Open Water Diver, Rescue Diver e possuir cinco   certificações em cursos de Especilidade PADI ou TecRec.</li>
+            <p>Nota: As certificações de especilidade ou TecRec devem ser da PADI, nenhuma outra certificação se qualifica.</p>
+            <li>Ter completado 50 mergulhos registrados.</li>
+        </ul>`
+    }
+];
+
+document.querySelectorAll('.btn-saiba-mais').forEach((btn, idx) => {
+    btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const modal = document.getElementById('modal-curso');
+        const modalBody = document.getElementById('modal-curso-body');
+        modalBody.innerHTML = cursosDetalhes[idx].conteudo;
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+    });
+});
+
+document.querySelector('.modal-curso-close').onclick = function() {
+    document.getElementById('modal-curso').style.display = 'none';
+    document.body.style.overflow = '';
+};
+window.onclick = function(event) {
+    const modal = document.getElementById('modal-curso');
+    if (event.target === modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = '';
+    }
+};
+</script>
+<a href="https://wa.me/556184842622?text=Ol%C3%A1,%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20cursos%20de%20mergulho,%20clique%20aqui%20e%20fale%20conosco." class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <img src="imagens/wpplogo.png" alt="WhatsApp" class="whatsapp-icon">
+</a>
+
+</body>
+</html>
